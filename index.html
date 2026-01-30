@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage NBA Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scoreboard-container">
+        <!-- Vintage Header -->
+        <div class="header">
+            <div class="header-lights">
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+            </div>
+            <h1 class="vintage-title">NBA SCOREBOARD</h1>
+            <div class="date-time" id="dateTime"></div>
+            <div class="header-lights">
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+            </div>
+        </div>
+
+        <!-- Games Container -->
+        <div id="gamesContainer" class="games-container">
+            <div class="loading">
+                <div class="flip-board">LOADING...</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="update-info">
+                <span class="blink">●</span> LIVE <span class="update-text">Updates every 30 seconds</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
